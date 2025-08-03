@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Site - Product Detail</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="animated-header">
+        <div class="container">
+            <h1 class="animated-title">Product Detail</h1>
+            <nav class="animated-nav">
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="cart.html">Cart</a>
+                <a href="checkout.html">Checkout</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <div class="container product-detail">
+            <div class="product-image">
+                <img id="product-image" src="" alt="Product Image" />
+            </div>
+            <div class="product-info">
+                <h2 id="product-title"></h2>
+                <p id="product-price" class="price"></p>
+                <p id="product-description" class="description"></p>
+                <button class="btn add-to-cart-btn" id="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="custom-footer">
+        <div class="footer-container">
+            <p class="footer-text">&copy; 2023 ShopPro. All Rights Reserved.</p>
+            <nav class="footer-nav">
+                <a href="index.html">Home</a> | 
+                <a href="products.html">Products</a> | 
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script>
+        // Sample product data
+        const products = {
+            1: {
+                title: "Product 1",
+                price: "$10.00",
+                description: "Product 1 is a high-quality item perfect for your needs.",
+                image: "images.jpeg"
+            },
+            2: {
+                title: "Product 2",
+                price: "$20.00",
+                description: "Product 2 is a premium item designed for ultimate satisfaction.",
+                image: "iphone-mockup-th.jpg"
+            }
+        };
+
+        // Extract product ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const productId = urlParams.get('id');
+
+        // Populate the page dynamically based on the product ID
+        if (products[productId]) {
+            const product = products[productId];
+            document.getElementById('product-image').src = product.image;
+            document.getElementById('product-title').textContent = product.title;
+            document.getElementById('product-price').textContent = product.price;
+            document.getElementById('product-description').textContent = product.description;
+
+            // Add product ID to "Add to Cart" button
+            document.getElementById('add-to-cart').onclick = () => addToCart(productId);
+        } else {
+            // Handle invalid product ID
+            document.querySelector('.product-detail').innerHTML = '<p>Product not found.</p>';
+        }
+
+        // Add to Cart function
+        function addToCart(id) {
+            alert(`Product ${id} added to cart!`);
+            // You can implement actual cart functionality here.
+        }
+    </script>
+</body>
+</html>

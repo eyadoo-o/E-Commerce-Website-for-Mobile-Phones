@@ -1,0 +1,492 @@
+*/* Universal box-sizing */
+* {
+    box-sizing: border-box;
+}
+
+/* Main Section */
+main {
+    padding: 50px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* Header styles */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 1rem 0;
+}
+
+/* Header */
+.animated-header {
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.animated-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.animated-title {
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.animated-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+/* General heading styles */
+h1, h2, h3 {
+    margin: 0.5rem 0;
+}
+
+/* Product grid layout */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Product card styling */
+.product-card {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    margin: 1rem 0;
+    width: calc(50% - 2rem);
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+/* Animated Title (Header Title) */
+.animated-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.8rem; 
+    z-index: 2;
+    position: relative;
+    text-align: center;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 2s ease-out;
+}
+
+/* Fade-In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating Box Animation */
+.product-card {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Main content area should fill the space between the header and footer */
+main {
+    flex: 1;
+}
+/* Universal box-sizing */
+* {
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+/* Main container */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Header section */
+.animated-header {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation links in header */
+.animated-nav a {
+    margin: 0 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+/* Navigation link hover effect */
+.animated-nav a:hover {
+    color: #f5a623;
+}
+
+/* Main product detail layout */
+.product-detail {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Product image styling */
+.product-image {
+    flex: 1 1 45%;
+    max-width: 45%;
+    margin-right: 20px;
+}
+
+.product-image img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Product information section */
+.product-info {
+    flex: 1 1 50%;
+    max-width: 50%;
+    padding: 10px 20px;
+}
+
+/* Product title */
+.product-info h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* Price styling */
+.price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #28a745;
+    margin: 10px 0;
+}
+
+/* Product description */
+.description {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Add to Cart button Product Detail*/
+.add-to-cart-btn {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Add to Cart button hover effect Product Detail */
+.add-to-cart-btn:hover {
+    background-color: #28a745;
+}
+/* Cart Section */
+.cart {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+.cart h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #333;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #fafafa;
+}
+
+/* Checkout button */
+.btn {
+    background-color: #28a745; 
+    color: white;
+    padding: 8px 16px; 
+    font-size: 1rem; 
+    border: none;
+    border-radius: 30px; 
+    cursor: pointer;
+    width: auto; 
+    margin-top: 15px;
+    transition: background-color 0.3s ease, transform 0.2s ease; 
+}
+
+.btn:hover {
+    background-color: #218838;  
+    transform: scale(1.05); 
+}
+
+
+/* Hero Section Shop Now */
+.hero-section {
+    background: url('1920x568-Benefits-of-Choosing-Shopify-for-Ecommerce-Store-Development.jpg') center center no-repeat; 
+    background-size: cover; 
+    text-align: center; 
+    padding: 120px 20px; 
+    color: white;
+}
+
+/* Hero Section Heading Shop Now*/
+.hero-content h2 {
+    font-size: 4rem; 
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: 1px; 
+}
+
+/* Hero Section Paragraph Shop Now*/
+.hero-content p {
+    font-size: 1.4rem; 
+    margin-bottom: 30px;
+    line-height: 1.6; 
+    max-width: 700px; 
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+/* Hero Button Shop Now */
+.btn-hero {
+    background-color: #000000; 
+    color: white;
+    padding: 12px 40px;
+    font-size: 1.2rem; 
+    border: none;
+    cursor: pointer;
+    border-radius: 30px; 
+    text-transform: uppercase;
+    letter-spacing: 1px; 
+    transition: background-color 0.3s ease, transform 0.3s ease; 
+}
+
+.btn-hero:hover {
+    background-color: #000000; 
+    transform: translateY(-3px); 
+}
+
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 2.5rem; 
+    }
+
+    .hero-content p {
+        font-size: 1.2rem; 
+        padding: 0 20px; 
+    }
+
+    .btn-hero {
+        padding: 10px 30px;
+    }
+}
+/* Featured Products Section */
+.featured-products {
+    margin-top: 50px;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: space-around; 
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.product-card {
+    width: 45%; 
+    background-color: white;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    width: 98%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid #f1f1f1;
+    border-radius: 8px 8px 0 0;
+}
+
+.product-card h3 {
+    margin: 15px 0;
+    font-size: 1.2rem;
+}
+
+.product-card .price {
+    font-size: 1.1rem;
+    color: #007bff;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.product-card .btn {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.product-card .btn:hover {
+    background-color: #218838;
+}
+
+/* Form Labels and Inputs */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #555;
+}
+
+form input {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    transition: border 0.3s ease, background-color 0.3s ease;
+}
+
+form input:focus {
+    border-color: #3498db;
+    background-color: #fff;
+    outline: none;
+}
+/* Ensure the body and html take full height */
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Footer styling to stick to the bottom */
+.custom-footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-text {
+    margin: 5px 0;
+    font-size: 0.8rem;
+    color: #ffffff;
+}
+
+.footer-nav {
+    margin-top: 5px;
+}
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #ffd700;
+}
+
+/* For devices smaller than 992px */
+@media (max-width: 992px) {
+    .animated-header {
+        padding: 10px;
+    }
+
+    .product-info {
+        padding: 10px;
+    }
+}
+
+/* For devices smaller than 576px */
+@media (max-width: 576px) {
+    .product-detail {
+        flex-direction: column;
+    }
+
+    .product-info h2 {
+        font-size: 1.2rem;
+    }
+}
